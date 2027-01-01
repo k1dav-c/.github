@@ -1,6 +1,0 @@
-{
-  "name": "Agent dispatch",
-  "description": "在 agentapi hub 交辦 issue 後，把 PR 的 review 與 /agent 留言轉給同一個 agent，PR 關閉時停掉 job。只用於 private repo。",
-  "iconName": "octicon dependabot",
-  "categories": ["Automation"]
-}
